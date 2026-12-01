@@ -1,3 +1,5 @@
+![Masthead Banner](https://i.pinimg.com/originals/a8/7f/4f/a87f4f342cdd9f3b06b8ff943dbf25b1.gif)
+
 <h1 align="center">Hi 👋, I'm Onur</h1>
 <h3 align="center">A student passionate about technology and software development</h3>
 
